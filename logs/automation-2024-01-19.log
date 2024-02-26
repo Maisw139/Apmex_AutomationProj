@@ -1,0 +1,642 @@
+21:56:15.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.710 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.711 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.711 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.711 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.712 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.713 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.716 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+21:56:15.717 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.717 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.717 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.717 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.719 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.720 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.722 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.722 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.725 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.725 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.726 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.726 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.726 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.726 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.727 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.727 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.727 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.727 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.728 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.728 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.730 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.730 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.730 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.730 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.730 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.730 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.731 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.731 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.732 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.732 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.732 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.732 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.733 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.739 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+21:56:15.741 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.741 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.741 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.742 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.766 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse-1220170493\testng-customsuite.xml
+
+21:56:15.832 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 23 ms.
+21:56:16.391 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@458342d3: 310 ms
+21:56:16.425 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@426b6a74: 34 ms
+21:56:16.451 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@63192798: 25 ms
+21:56:16.474 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7c56e013: 22 ms
+21:56:16.494 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7adf16aa: 11 ms
+21:56:16.495 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@34a1d21f: 0 ms
+22:31:26.513 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+22:31:44.911 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+22:31:45.381 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+22:31:47.581 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+22:31:48.339 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+22:34:16.746 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+22:34:28.125 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+22:34:28.540 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+22:34:31.647 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+22:34:32.658 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+22:44:49.300 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+22:44:59.800 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+22:45:00.161 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+22:45:01.812 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+22:45:02.539 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:21:36.641 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:21:45.758 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:21:46.506 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:21:47.777 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+08:21:48.448 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:42:48.031 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:42:57.419 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:42:57.928 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:42:59.559 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+08:43:00.336 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:43:56.653 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:44:01.033 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:44:01.334 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:44:02.756 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+08:44:03.393 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:44:54.730 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:45:01.750 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+09:45:01.980 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+09:45:05.280 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+09:45:05.287 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+09:45:28.684 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+09:45:28.797 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+09:45:28.797 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+09:45:28.807 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+09:45:28.846 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+10:40:57.230 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+10:41:04.066 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+10:41:04.739 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+10:41:06.629 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+10:41:07.222 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+10:41:37.033 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\test-output\testng-failed.xml
+
+10:41:43.493 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+10:41:43.904 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+10:41:45.506 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+10:41:46.244 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:01:04.129 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:01:16.268 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:01:16.921 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:01:22.710 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:01:24.393 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:12:43.022 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:12:55.951 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:12:58.670 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:15:42.419 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:15:53.647 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:15:54.577 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:16:00.137 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:16:01.724 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:17:36.386 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:17:45.543 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:17:45.754 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:17:47.404 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+15:17:47.983 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:39:56.160 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:40:03.945 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:40:04.256 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:40:05.020 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+16:01:50.504 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:01:56.940 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+16:01:57.208 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+16:01:59.655 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+16:01:59.658 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+16:02:24.005 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+16:02:24.110 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+16:02:24.111 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+16:02:24.118 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+16:02:24.164 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+16:09:45.369 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:09:51.833 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+16:09:52.063 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+16:09:55.280 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+16:09:55.286 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+16:10:17.834 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+16:10:17.945 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+16:10:17.945 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+16:10:17.949 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+16:10:17.996 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+16:10:58.786 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:11:06.524 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+16:11:07.011 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+16:11:08.793 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+16:11:09.464 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+16:18:09.524 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:18:17.780 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+16:18:18.023 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+16:18:19.945 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+16:18:20.597 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+16:19:35.079 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:19:41.042 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+16:19:41.758 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+16:19:44.071 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+16:19:44.827 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:15:49.530 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:16:01.793 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:16:01.981 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:16:03.753 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+17:16:04.358 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:46:05.942 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:46:13.402 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:46:13.810 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:46:15.200 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+17:46:15.854 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:55:12.825 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:55:18.607 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:55:19.192 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:55:19.193 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+17:55:20.049 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:50:41.943 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:50:54.398 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:50:54.854 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:50:54.854 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+18:50:55.762 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:52:44.041 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:52:51.323 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:52:51.715 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:52:54.308 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+18:52:54.913 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:53:53.047 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:54:01.528 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:54:01.877 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:54:03.177 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+18:54:03.863 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+19:04:42.475 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+19:04:49.198 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+19:04:49.512 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+19:04:51.315 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+19:04:52.750 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+19:38:35.724 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+19:38:44.116 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+19:38:44.378 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+19:38:46.020 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+19:38:46.702 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+19:41:14.019 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+19:41:20.570 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+19:41:20.869 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+19:41:22.545 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+19:41:23.199 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+19:59:23.023 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+19:59:31.482 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+19:59:31.775 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+19:59:32.630 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+20:08:18.007 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+20:08:31.832 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+20:08:32.213 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+20:08:34.492 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+20:08:34.497 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+20:08:58.131 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+20:08:58.601 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+20:08:58.602 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+20:08:58.605 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+20:08:58.633 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+22:30:57.938 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+22:31:11.965 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+22:31:12.213 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+22:31:14.627 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+22:57:24.170 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+22:57:34.972 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+22:57:35.167 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+22:57:37.994 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+23:01:55.982 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+23:01:55.990 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:01:55.995 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:55.995 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:55.996 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:55.996 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:55.996 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:55.996 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.002 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+23:01:56.018 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 16 ms.
+23:01:56.020 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.021 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.022 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.022 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.023 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.023 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.025 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.026 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.027 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.027 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.036 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.036 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.036 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.037 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.037 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.037 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.037 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.037 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.038 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.040 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.040 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.041 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+23:01:56.041 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.041 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.042 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.042 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.042 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.042 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.042 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.043 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.044 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.045 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.045 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.046 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.046 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.047 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.047 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.047 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.047 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.048 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.048 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.048 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.048 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.049 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.049 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.049 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.049 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.051 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.055 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+23:01:56.056 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.056 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.056 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+23:01:56.057 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+23:01:56.065 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse--1510002826\testng-customsuite.xml
+
+23:01:56.088 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+23:01:56.428 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@2611b9a3: 148 ms
+23:01:56.444 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7b64240d: 16 ms
+23:01:56.460 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@277f7dd3: 16 ms
+23:01:56.471 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6ca0256d: 11 ms
+23:01:56.493 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@77602954: 22 ms
+23:01:56.493 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@e260766: 0 ms
+23:07:45.349 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+23:07:52.600 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+23:07:52.953 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+23:07:55.082 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:03:40.645 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:03:55.125 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:03:55.493 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:04:18.029 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:08:37.868 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:08:51.427 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:08:51.777 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:09:13.798 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:14:35.845 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:14:42.807 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:14:43.069 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:15:05.244 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:16:29.798 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:16:37.139 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:16:37.485 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:16:59.347 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:19:44.261 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:19:50.753 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:19:50.990 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:19:53.125 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:25:52.929 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:25:58.521 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:25:59.144 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:26:21.214 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:34:16.734 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:34:23.071 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:34:23.399 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:34:45.144 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:43:40.368 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:43:46.251 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:43:46.699 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:44:09.085 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:02:21.145 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:02:27.942 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:02:28.151 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:02:50.432 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:05:36.518 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:05:44.189 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:05:44.473 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:06:07.021 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:07:08.594 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:07:14.470 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:07:14.898 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:07:37.509 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:09:08.630 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:09:14.631 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:09:14.911 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:09:17.647 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:29:06.406 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:29:13.640 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:29:14.056 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:29:16.263 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:50:00.832 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:50:08.237 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:50:08.440 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:50:09.326 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+10:20:42.838 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+10:20:50.584 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+10:20:50.851 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+10:20:53.005 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+10:20:53.666 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+10:30:07.931 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+10:30:17.086 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+10:30:17.312 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+10:30:22.435 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+10:30:23.004 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+10:43:54.242 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+10:44:03.642 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+10:44:04.608 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+10:44:08.314 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+10:44:09.714 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+10:45:10.269 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+10:45:19.276 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+10:45:20.078 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+10:45:23.563 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+10:45:23.570 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+10:45:48.425 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+10:45:49.105 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+10:45:49.105 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+10:45:49.108 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+10:45:49.146 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:09:56.817 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:10:05.607 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:10:05.921 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:10:07.214 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:10:28.113 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:21:29.024 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:21:38.112 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:21:39.029 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:21:40.145 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:22:00.805 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:22:18.207 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:22:24.678 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:22:25.158 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:22:27.273 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:22:27.917 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:40:51.586 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:40:57.902 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:40:58.079 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:40:59.426 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:41:00.130 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:20:26.059 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:20:34.515 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:20:34.856 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:20:36.383 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+15:20:37.087 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:20:58.984 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:21:05.643 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:21:06.206 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:21:07.392 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+15:21:28.045 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:30:49.130 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:30:55.734 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:30:56.012 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:30:57.299 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+15:31:17.989 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:38:04.905 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:38:12.390 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:38:12.734 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:38:13.875 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+15:38:34.546 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+08:30:58.131 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+08:31:10.135 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+08:31:11.489 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+08:31:15.158 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+08:31:36.640 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:30:51.349 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:31:02.666 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:31:03.187 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:31:04.690 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+09:31:25.400 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:49:06.388 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:49:17.769 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:49:18.154 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:49:19.835 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+09:49:40.530 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:00:28.440 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:00:40.056 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:00:40.291 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:00:42.529 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:01:03.424 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:29:38.031 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:29:49.426 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:29:49.752 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:29:51.903 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:29:52.741 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:30:27.487 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:30:32.915 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:30:33.436 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:30:35.556 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:30:36.471 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:32:03.089 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:32:10.321 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:32:10.538 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:32:11.943 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:32:12.958 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:34:59.704 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:35:05.589 [main] INFO  testCases.TC_003_LoginDataDrivenTest - Launching the application.
+11:35:08.764 [main] INFO  testCases.TC_003_LoginDataDrivenTest -  Starting TC_003_LoginDataDrivenTest 
+11:35:10.620 [main] INFO  testCases.TC_003_LoginDataDrivenTest -  Starting TC_003_LoginDataDrivenTest 
+11:35:12.401 [main] INFO  testCases.TC_003_LoginDataDrivenTest - Closing the application
+11:45:17.584 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:45:25.701 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:45:26.657 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:45:27.927 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:45:29.421 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:51:33.633 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+11:51:40.161 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:51:40.527 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:51:42.809 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:51:44.268 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+12:43:50.587 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+12:44:01.609 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+12:44:02.242 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+12:44:04.108 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+12:44:04.798 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+12:44:57.732 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+12:45:04.085 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+12:45:04.411 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+12:45:06.008 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+12:45:06.657 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+13:00:11.258 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+13:00:11.394 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+13:00:13.160 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+13:00:13.852 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+13:21:43.964 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
