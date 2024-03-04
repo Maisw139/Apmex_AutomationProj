@@ -2,37 +2,29 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-02-25T15:11:34 CST" name="Suite" finished-at="2024-02-25T15:12:30 CST" duration-ms="56026">
+  <suite started-at="2024-03-04T12:51:05 CST" name="Suite" finished-at="2024-03-04T12:55:58 CST" duration-ms="292816">
     <groups>
-      <group name="Master">
-        <method signature="TC_006_CreditCardPaymentTest.test_CreditCardPayment()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@37afeb11]" name="test_CreditCardPayment" class="testCases.TC_006_CreditCardPaymentTest"/>
-      </group> <!-- Master -->
-      <group name="Sanity">
-        <method signature="TC_006_CreditCardPaymentTest.test_CreditCardPayment()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@37afeb11]" name="test_CreditCardPayment" class="testCases.TC_006_CreditCardPaymentTest"/>
-      </group> <!-- Sanity -->
+      <group name="ErrorHandling">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@30af5b6b]" name="submitOrder" class="SeleniumFrameWorkDesign.tests.SubmitOrderTest"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@30af5b6b]" name="submitOrder" class="SeleniumFrameWorkDesign.tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
     </groups>
-    <test started-at="2024-02-25T15:11:34 CST" name="Test" finished-at="2024-02-25T15:12:30 CST" duration-ms="56026">
-      <class name="testCases.TC_006_CreditCardPaymentTest">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@37afeb11]" started-at="2024-02-25T15:11:34 CST" name="setup" finished-at="2024-02-25T15:11:42 CST" duration-ms="7314" status="PASS">
+    <test started-at="2024-03-04T12:51:05 CST" name="Submit Order Test" finished-at="2024-03-04T12:55:58 CST" duration-ms="292816">
+      <class name="SeleniumFrameWorkDesign.tests.SubmitOrderTest">
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@30af5b6b]" started-at="2024-03-04T12:51:06 CST" name="submitOrder" data-provider="getData" finished-at="2024-03-04T12:55:58 CST" duration-ms="292608" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[{password=August!1982, product=1, email=anubhooti.sharma@apmex.com}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="test_CreditCardPayment()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@37afeb11]" started-at="2024-02-25T15:11:42 CST" name="test_CreditCardPayment" finished-at="2024-02-25T15:12:29 CST" duration-ms="47357" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test_CreditCardPayment -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@37afeb11]" started-at="2024-02-25T15:12:29 CST" name="tearDown" finished-at="2024-02-25T15:12:30 CST" duration-ms="922" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- testCases.TC_006_CreditCardPaymentTest -->
-    </test> <!-- Test -->
+        </test-method> <!-- submitOrder -->
+      </class> <!-- SeleniumFrameWorkDesign.tests.SubmitOrderTest -->
+    </test> <!-- Submit Order Test -->
   </suite> <!-- Suite -->
 </testng-results>
