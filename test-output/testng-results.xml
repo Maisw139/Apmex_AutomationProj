@@ -2,7 +2,7 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-03-04T12:51:05 CST" name="Suite" finished-at="2024-03-04T12:55:58 CST" duration-ms="292816">
+  <suite started-at="2024-03-05T12:26:38 CST" name="Suite" finished-at="2024-03-05T12:28:17 CST" duration-ms="98825">
     <groups>
       <group name="ErrorHandling">
         <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@30af5b6b]" name="submitOrder" class="SeleniumFrameWorkDesign.tests.SubmitOrderTest"/>
@@ -11,13 +11,13 @@
         <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@30af5b6b]" name="submitOrder" class="SeleniumFrameWorkDesign.tests.SubmitOrderTest"/>
       </group> <!-- Purchase -->
     </groups>
-    <test started-at="2024-03-04T12:51:05 CST" name="Submit Order Test" finished-at="2024-03-04T12:55:58 CST" duration-ms="292816">
+    <test started-at="2024-03-05T12:26:38 CST" name="Submit Order Test" finished-at="2024-03-05T12:28:17 CST" duration-ms="98825">
       <class name="SeleniumFrameWorkDesign.tests.SubmitOrderTest">
-        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@30af5b6b]" started-at="2024-03-04T12:51:06 CST" name="submitOrder" data-provider="getData" finished-at="2024-03-04T12:55:58 CST" duration-ms="292608" status="PASS">
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@30af5b6b]" started-at="2024-03-05T12:26:38 CST" name="submitOrder" data-provider="getData" finished-at="2024-03-05T12:28:17 CST" duration-ms="98618" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{password=August!1982, product=1, email=anubhooti.sharma@apmex.com}]]>
+                <![CDATA[{lastName=Sharma, product=1 oz Gold Bar - PAMP Suisse (In Assay), CVV=321, Apt=13M, city=okc, cc_ExpDate=02/25, mobile=1234567890, cc_name=Anu, Addr=5300 W Memorial Rd, zipcode=73142, firstName=Anu, password=August!1982, State=OK, Ctry=US, cc_number=4111 1111 1111 1111, email=anubhooti.sharma@apmex.com}]]>
               </value>
             </param>
           </params>
