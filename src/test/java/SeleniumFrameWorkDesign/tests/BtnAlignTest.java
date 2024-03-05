@@ -29,7 +29,7 @@ public class BtnAlignTest extends BaseTest1
 	
 			//CheckOutPage1 chkOut = new CheckOutPage1(driver);
 	
-			ProductCatalogue productCatalogue = lp.loginApplication(input.get("email"),input.get("password") );	
+			ProductCatalogue productCatalogue = lp.loginApplication() ;	
 			productCatalogue.ApplyFilters();
 			//productCatalogue.getProducts();
 			try

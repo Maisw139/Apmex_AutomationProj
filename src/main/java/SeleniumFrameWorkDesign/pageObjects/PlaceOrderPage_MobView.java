@@ -1,6 +1,7 @@
 
 
 package SeleniumFrameWorkDesign.pageObjects;
+import java.util.HashMap;
 import java.util.List;
 import java.util.NoSuchElementException;
 import org.openqa.selenium.By;
@@ -125,7 +126,42 @@ public class PlaceOrderPage_MobView extends AbstractComponents1
 	@FindBy(xpath="//button[contains(text(),'Save Address')]")
 	WebElement saveAddr;
 	
+	private String firstName , lastName , Addr,Apt,Ctry,State,city,mobile,Zipcode ;
+	private String cc_name,cc_number,cc_ExpDate,CVV; 
 	
+	
+	public void setAddrDetails(HashMap<String,String>input)
+	{
+		//"firstName": "Anu",
+		this.firstName=input.get("firstName");
+		//"lastName": "Sharma",
+		this.lastName=input.get("lastName");
+		//"Addr":"5300 W Memorial Rd",
+		this.Addr=input.get("Addr");
+		//"Apt":"13M",
+		this.Apt=input.get("Apt");
+		//"Ctry":"US",
+		this.Ctry=input.get("Ctry");
+		//"State":"OK",
+		this.State=input.get("State");
+		//"city":"okc", 
+	    this.city=input.get("city");
+		//"mobile": "1234567890",
+	    this.mobile=input.get("mobile");
+	    this.Zipcode=input.get("zipcode");
+	}
+	
+	public void setCCDetails(HashMap<String,String>input)
+	{
+		//"cc_name": "Anu",
+		this.cc_name=input.get("cc_name");
+	    //"cc_number":"4111 1111 1111 1111",
+		this.cc_number=input.get("cc_number");		
+	    //"cc_ExpDate":"02/25",
+		this.cc_ExpDate=input.get("cc_ExpDate");
+	    //"CVV":"321",
+		this.CVV=input.get("CVV");
+	}
 	
 	
 	// IN CASE OF PRODUCTION SITE
@@ -211,7 +247,7 @@ public class PlaceOrderPage_MobView extends AbstractComponents1
 			
 		    
 		    System.out.println("Add new card clicked from try");
-		    
+		    ccname.clear();
 		    ccname.sendKeys("Anu_test Sharma");
 			
 		

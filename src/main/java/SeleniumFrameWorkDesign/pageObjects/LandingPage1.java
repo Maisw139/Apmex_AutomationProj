@@ -4,6 +4,8 @@
 
 
 package SeleniumFrameWorkDesign.pageObjects;
+import java.util.HashMap;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -62,7 +64,11 @@ public class LandingPage1 extends AbstractComponents1
 	}
 	*/
 	    WebDriver driver;
-		
+	    private String email;
+		private String password;
+	    
+	    
+	    
 		public LandingPage1(WebDriver driver)
 		{
 			super(driver);
@@ -92,17 +98,24 @@ public class LandingPage1 extends AbstractComponents1
 		@FindBy(xpath="//button[contains(text(),'Login')]")
 		WebElement submit;
 		//button[contains(text(),'Login')]
-		
-		
-		
+			
 		@FindBy(xpath="//a[@class='cc-btn cc-dismiss']")
 		WebElement btnDismiss;
 		
 		@FindBy(xpath="//li[contains(text(),'The email or password provided is incorrect.')]")
 		WebElement errorMessage;
 		
+		
+		public void setLoginCredentials(HashMap<String,String> input)
+		{
+			email=input.get("email");
+			password=input.get("password");
+			
+		}
+		
+		
 		//public ProductCatalogue loginApplication(String email,String password)
-		public ProductCatalogue loginApplication(String email,String password) throws Throwable
+		public ProductCatalogue loginApplication() throws Throwable
 		{
 			
 			//try
@@ -133,13 +146,14 @@ public class LandingPage1 extends AbstractComponents1
 			// DIFF 1. BELOW IS THE XPATH FOR MESSAGE COMING ON APMEX TESTSITE  - IN CASE OF PROD NOT COMING     
 			try
 			{
-			driver.findElement(By.xpath("//div[@class='modal-content']//button[@class='close']")).click();
+				driver.findElement(By.xpath("//div[@class='modal-content']//button[@class='close']")).click();
 			}
 			catch (Exception Ex)
 			{
 				ProductCatalogue productCatalogue = new ProductCatalogue(driver);
 				return productCatalogue;
 			}
+			
 			ProductCatalogue productCatalogue = new ProductCatalogue(driver);
 			return productCatalogue;
 		
@@ -159,7 +173,6 @@ public class LandingPage1 extends AbstractComponents1
 		
 		public String getErrorMessage()
 		{
-			
 			waitForElementToAppear(errorMessage);
 			return errorMessage.getText();
 		}

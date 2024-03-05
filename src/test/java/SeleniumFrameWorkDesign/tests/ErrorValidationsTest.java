@@ -26,8 +26,8 @@ public class ErrorValidationsTest extends BaseTest1
 		    //reporter.config().setDocumentTitle("Test Results");
 		    
         	//ExtentReports extent = new ExtentReports();
-        	//lp.loginApplication(null, null);
-		    lp.loginApplication("anu@mail.com", "Anubhuti@1982");
+        	lp.loginApplication();
+		    //lp.loginApplication("anu@mail.com", "Anubhuti@1982");
         	lp.getErrorMessage();
         	//if()
         	Assert.assertEquals("The email or password provided is incorrect.",lp.getErrorMessage() );

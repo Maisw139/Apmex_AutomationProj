@@ -5,13 +5,17 @@
     <listener class-name="SeleniumFrameWorkDesign.testsComponents.Listeners1"/>
   </listeners>
   <test thread-count="5" name="Submit Order Test(failed)">
+    <groups>
+      <run>
+        <include name="Purchase"/>
+      </run>
+    </groups>
     <classes>
-      <class name="SeleniumFrameWorkDesign.tests.BtnAlignTest">
+      <class name="SeleniumFrameWorkDesign.tests.SubmitOrderTest">
         <methods>
-          <include name="SrchPage"/>
-          <include name="launchApplication"/>
+          <include name="submitOrder" invocation-numbers="0"/>
         </methods>
-      </class> <!-- SeleniumFrameWorkDesign.tests.BtnAlignTest -->
+      </class> <!-- SeleniumFrameWorkDesign.tests.SubmitOrderTest -->
     </classes>
   </test> <!-- Submit Order Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

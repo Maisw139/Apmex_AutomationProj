@@ -45,7 +45,8 @@ public class ProductCatalogue extends AbstractComponents1
 		srchTxtBox.sendKeys(productname);
 		srchSubmit.click();
 		
-		String str = "'pdt-";
+		//String str = "'pdt-";
+		String str="'";
 		str=str.concat(productname+"'");
 		System.out.println(str);
 		
@@ -57,12 +58,13 @@ public class ProductCatalogue extends AbstractComponents1
 		//WebElement prod1 = driver.findElement(By.xpath("//div[@class='search-main']//div[@id="+str+"]//i[@class='add-to-cart-button'] | //div[@class='search-main']//div[@id="+str+"]//a[@title='1 oz American Gold Eagle Coin BU (Rand...']"));
 		//WebElement prod1 = driver.findElement(By.xpath("//div[@class='search-main']//div[@id="+str+"]//a[@title='1 oz American Gold Eagle Coin BU (Rand...']"));
 		
-		WebElement prod1= driver.findElement(By.xpath("//div[@class='search-main']//div[@id="+str+"]//i[@class='add-to-cart-button'] | //div[@class='search-main']//div[@id="+str+"]//div[@class='vwoAddToCart']"));
-		
+		//WebElement prod1= driver.findElement(By.xpath("//div[@class='search-main']//div[@id="+str+"]//i[@class='add-to-cart-button'] | //div[@class='search-main']//div[@id="+str+"]//div[@class='vwoAddToCart']"));//
+		WebElement prod1= driver.findElement(By.xpath("//a[@title="+str+"]//i[@class='add-to-cart-button'] | //div[@class='search-main']//div[@id="+str+"]//div[@class='vwoAddToCart']"));
 		//waitForElementToAppear(prod1);
 		//try
 		//{
-			prod1.click();
+			moveTo(prod1);
+			//prod1.click();
 
 			
 		//}
