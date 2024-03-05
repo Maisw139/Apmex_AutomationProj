@@ -2,7 +2,20 @@
 {
 	"email" : "anubhooti.sharma@apmex.com", 
 	"password" : "August!1982",
-	"product" : "1"
+	"product" : "1 oz Gold Bar - PAMP Suisse w/ Assay Card",
+	"firstName": "Anu",
+	"lastName": "Sharma",
+	"Addr":"5300 W Memorial Rd",
+	"Apt":"13M",
+	"Ctry":"US",
+	"State":"OK",
+	"city":"okc",
+	"zipcode":"73142", 
+    "mobile": "1234567890",
+    "cc_name": "Anu",
+    "cc_number":"4111 1111 1111 1111",
+    "cc_ExpDate":"02/25",
+    "CVV":"321"
 }
 ]
 
