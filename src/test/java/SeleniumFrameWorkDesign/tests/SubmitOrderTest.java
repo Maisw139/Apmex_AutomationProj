@@ -19,6 +19,7 @@ import com.aventstack.extentreports.markuputils.ExtentColor;
 import com.aventstack.extentreports.markuputils.MarkupHelper;
 import SeleniumFrameWorkDesign.pageObjects.CheckOutPage1;
 import SeleniumFrameWorkDesign.pageObjects.LandingPage1;
+import SeleniumFrameWorkDesign.pageObjects.OrderInfoPage;
 import SeleniumFrameWorkDesign.pageObjects.PlaceOrderPage;
 import SeleniumFrameWorkDesign.pageObjects.PlaceOrderPage_MobView;
 //import Automation.Pageobjects.LandingPage;
@@ -72,8 +73,21 @@ public class SubmitOrderTest extends BaseTest1
 		
 		poPage_MobVw.setAddrDetails(input);
 		poPage_MobVw.setCCDetails(input);
-		poPage_MobVw.PlaceOrder();
+		OrderInfoPage ordinfopage= poPage_MobVw.PlaceOrder();
 		Listeners1.extentTest.get().log(Status.PASS,"      Verified Order placed for Prod "+input.get("product"));
+		
+		//OrderInfoPage ordinfopage=poPage.PlaceOrder(); 
+		//ordinfopage.closeFeedbackPopup();
+		ordinfopage.closeOrderTrackingPopup();
+		//obj.waitForAjaxControls(10);
+		//Thread.sleep(500);
+		
+		String mssg = ordinfopage.mssgSubmit();
+			
+		Assert.assertEquals(mssg, "Your order has been submitted.");
+		
+		Listeners1.extentTest.get().log(Status.PASS,"      Verified Order placed for Prod "+input.get("product"));
+		
 	
 	}	
 		

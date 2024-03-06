@@ -35,6 +35,12 @@ public class PlaceOrderPage_MobView extends AbstractComponents1
 	@FindBy(xpath="//a[contains(text(),' Review Your Order')]")
 	WebElement BtnReviewOrder;
 	
+
+    //Place Your Order
+	@FindBy (xpath = "//a[(normalize-space(text())='Place Your Order')]")
+	WebElement BtnPlaceOrder;
+	
+	
 	@FindBy(id="card-holder-name-1")
 	WebElement ccname;
 
@@ -336,9 +342,11 @@ public void Payment_AddCard() throws InterruptedException
 	//String ccption_rdbtn1=driver.findElement(By.xpath("//a[contains(text(),'Credit Card')]/parent::div//i")).getAttribute("class");
 	//System.out.println(ccption_rdbtn1);
 	//if(ccption_rdbtn.equalsIgnoreCase("not-disabled target-icon apmex-icons-circle-blank"))
-	if(ccption_rdbtn.contains("not-disabled target-icon apmex-icons-circle-blank"))
+	//if(ccption_rdbtn.contains("not-disabled target-icon apmex-icons-circle-blank"))
+	if(ccption_rdbtn.contentEquals("apmex-icons-circle-blank not-disabled target-icon"))
 	{
 		System.out.println("Going to click radit btn credit card");
+		//To scroll up the screen 
 		driver.findElement(By.cssSelector("body")).sendKeys(Keys.CONTROL, Keys.UP);
 		Thread.sleep(500);
 		chkCC.click();
@@ -607,7 +615,7 @@ public void ShippingTo_AddAddress() throws InterruptedException
 }
 
 
-public void PlaceOrder() throws InterruptedException
+public OrderInfoPage PlaceOrder() throws InterruptedException
 {	
 	
 	System.out.println("Inside function - Place Order page");
@@ -637,7 +645,26 @@ public void PlaceOrder() throws InterruptedException
 	//BtnReviewOrder.getLocation();
 	//BtnReviewOrder.getCssValue();
 	//--------------------------------------------------
+	System.out.println("Btn Review Order Method clicked");
 	
+	try
+	{
+		System.out.println("Inside try clicking button place order");
+		
+		moveTo(BtnPlaceOrder);
+	}
+	catch(InterruptedException e)
+	{
+		System.out.println("Inside catch try clicking button place order");
+		
+		BtnPlaceOrder.click();
+		//moveTo(BtnReviewOrder);
+		e.printStackTrace();
+	}
+	
+	
+	
+	return new OrderInfoPage(driver);
 
 }     
 }

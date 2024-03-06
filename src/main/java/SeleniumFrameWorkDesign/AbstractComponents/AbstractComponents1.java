@@ -138,7 +138,7 @@ public class AbstractComponents1
 		catch(Exception Exe)
 		{
 		
-			
+			Thread.sleep(500);
 			js.executeScript("arguments[0].scrollIntoView(true);", FindBy);
 			//js.executeScript("window.scrollBy(0,1000)");
 			//FindBy.click();
