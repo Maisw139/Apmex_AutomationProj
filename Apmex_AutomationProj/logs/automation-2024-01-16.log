@@ -1,0 +1,544 @@
+09:16:40.643 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:30:17.801 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:30:24.793 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:30:25.168 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:30:27.942 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+09:40:44.477 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+09:40:50.673 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+09:40:51.020 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+09:40:53.332 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+12:31:38.695 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+12:31:51.282 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+12:31:51.485 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+12:31:53.773 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+12:32:54.512 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+12:33:00.741 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+12:33:01.032 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+12:33:04.281 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+13:11:02.598 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+13:11:12.251 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+13:11:12.988 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+13:11:16.209 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+13:20:58.816 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+13:21:08.789 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+13:21:09.104 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+13:21:11.388 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+14:18:57.486 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+14:19:10.537 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+14:19:10.838 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+14:19:14.524 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+14:20:03.720 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+14:20:12.099 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+14:20:12.380 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+14:20:15.182 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+14:25:16.461 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+14:25:29.262 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+14:25:29.572 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+14:25:33.659 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+14:46:10.173 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+14:46:22.549 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+14:46:23.124 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+14:46:25.313 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:05:56.557 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:06:08.982 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:06:10.224 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:06:13.386 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:09:06.696 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:09:16.906 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:09:17.301 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:09:20.264 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+15:10:20.829 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:10:28.806 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:10:29.090 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:24:29.897 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\test-output\testng-failed.xml
+
+15:24:43.620 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+15:24:44.307 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+15:27:52.287 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+15:28:06.788 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+15:28:07.117 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+15:28:12.092 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+15:28:12.112 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+15:28:35.760 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+15:28:35.861 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+15:28:35.862 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+15:28:35.868 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+15:28:35.927 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+16:22:55.252 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:23:07.782 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+16:23:08.127 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+16:23:11.555 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+16:23:11.573 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+16:23:34.318 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+16:23:34.415 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+16:23:34.416 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+16:23:34.421 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+16:23:34.509 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+16:25:44.390 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:25:58.386 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+16:25:58.756 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+16:26:02.112 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+16:28:18.359 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+16:28:39.249 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+16:28:39.656 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+16:28:42.957 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:05:32.781 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+17:05:32.796 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+17:05:32.801 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.801 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.803 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.803 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.804 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.804 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.808 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+17:05:32.876 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 68 ms.
+17:05:32.878 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.879 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.881 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.881 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.885 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.885 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.886 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.886 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.888 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.888 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.888 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.888 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.890 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.890 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.891 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.892 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.892 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:05:32.892 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:05:32.912 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse-755174202\testng-customsuite.xml
+
+17:05:32.943 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+17:05:33.371 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3829ac1: 239 ms
+17:05:33.392 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7bc10d84: 21 ms
+17:05:33.410 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1c80e49b: 17 ms
+17:05:33.421 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7b64240d: 11 ms
+17:05:33.429 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4f2613d1: 8 ms
+17:05:33.430 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6d24ffa1: 1 ms
+17:07:32.351 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+17:07:32.361 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+17:07:32.364 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.364 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.365 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.365 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.366 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.366 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.371 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+17:07:32.393 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 21 ms.
+17:07:32.395 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.396 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.397 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.397 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.397 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.397 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.399 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.399 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.400 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.400 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.401 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.401 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.401 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.401 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.404 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+17:07:32.404 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.405 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.406 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.406 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:07:32.406 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:07:32.416 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse-2060058581\testng-customsuite.xml
+
+17:07:32.441 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+17:07:32.536 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@163d04ff: 62 ms
+17:07:32.536 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7c209437: 0 ms
+17:07:32.543 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@79145d5a: 6 ms
+17:07:32.547 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@58359ebd: 4 ms
+17:07:32.547 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@24b6b8f6: 0 ms
+17:07:32.548 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@72cf2de5: 0 ms
+17:09:35.879 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:09:53.947 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:09:54.424 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:09:56.844 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:10:40.519 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+17:10:40.535 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+17:10:40.537 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.537 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.537 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.537 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.538 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.538 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.544 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+17:10:40.590 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 46 ms.
+17:10:40.591 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.593 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+17:10:40.594 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.594 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.594 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.594 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.597 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.597 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.597 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.598 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.602 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.602 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.602 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.603 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.604 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+17:10:40.604 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.605 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.605 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.605 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:10:40.605 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:10:40.616 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse--413447769\testng-customsuite.xml
+
+17:10:40.645 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+17:10:41.070 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3f363cf5: 230 ms
+17:10:41.101 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@3234f74e: 31 ms
+17:10:41.122 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@61bcd567: 21 ms
+17:10:41.131 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@2692b61e: 9 ms
+17:10:41.141 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@55e8ec2f: 9 ms
+17:10:41.141 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4f2613d1: 0 ms
+17:41:25.403 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:42:42.542 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:42:55.592 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:42:56.063 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:42:58.635 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:45:56.442 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:46:05.218 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:46:05.902 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:46:08.985 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:55:26.200 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:55:38.942 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:55:39.319 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:55:42.659 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:58:00.632 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+17:58:10.701 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+17:58:11.656 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+17:58:14.351 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+17:59:48.512 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.521 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+17:59:48.523 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.524 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.524 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.524 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.525 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.525 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+17:59:48.577 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 45 ms.
+17:59:48.583 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.601 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+17:59:48.603 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.604 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.605 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.605 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.616 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.616 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.617 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.617 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.621 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.622 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.622 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.622 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.624 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.624 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.626 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.626 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.626 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:59:48.627 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:59:48.638 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse--1779110439\testng-customsuite.xml
+
+17:59:48.667 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+17:59:48.995 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3829ac1: 178 ms
+17:59:49.041 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7bc10d84: 45 ms
+17:59:49.066 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1c80e49b: 25 ms
+17:59:49.082 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7b64240d: 16 ms
+17:59:49.091 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4f2613d1: 8 ms
+17:59:49.091 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6d24ffa1: 0 ms
+18:03:01.872 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:03:10.729 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:03:11.092 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:03:13.814 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:03:41.360 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.369 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+18:03:41.370 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.371 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.371 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.371 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.372 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.372 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.377 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+18:03:41.392 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+18:03:41.393 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.395 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.396 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.397 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.399 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.399 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.404 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.404 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.406 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:03:41.406 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.407 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.408 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.409 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.409 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.411 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.412 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.413 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.414 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.414 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:03:41.414 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:03:41.425 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse--392523021\testng-customsuite.xml
+
+18:03:41.447 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+18:03:53.944 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:03:54.387 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:03:56.950 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:04:00.752 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@7a1f8def: 84 ms
+18:04:00.768 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@c1fa7d4: 16 ms
+18:04:00.778 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@31e04b13: 10 ms
+18:04:00.786 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@552ed807: 7 ms
+18:04:00.795 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3f1ddac2: 8 ms
+18:04:00.795 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3be4fcc0: 0 ms
+18:04:25.955 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:04:25.968 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+18:04:25.972 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:25.972 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:25.975 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:04:25.975 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:25.976 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:25.977 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:25.985 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+18:04:26.009 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 23 ms.
+18:04:26.012 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.014 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.016 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.016 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.017 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.018 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.023 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.024 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.025 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.025 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.027 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.028 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.029 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.029 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.031 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:04:26.032 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+18:04:26.034 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.035 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.035 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:04:26.035 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:04:26.056 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse-1655941420\testng-customsuite.xml
+
+18:04:26.104 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms.
+18:04:42.096 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:04:42.695 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:04:46.213 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:04:50.553 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@7a1f8def: 160 ms
+18:04:50.577 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@c1fa7d4: 22 ms
+18:04:50.605 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@31e04b13: 25 ms
+18:04:50.625 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@552ed807: 20 ms
+18:04:50.645 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3f1ddac2: 20 ms
+18:04:50.646 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3be4fcc0: 1 ms
+18:10:56.074 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:11:07.769 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:11:08.113 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:11:11.126 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:23:25.608 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:23:35.603 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:23:36.976 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:23:38.902 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:39:54.441 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+18:39:54.454 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+18:39:54.459 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.460 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.461 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.461 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.463 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.464 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.471 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+18:39:54.518 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 47 ms.
+18:39:54.520 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+18:39:54.520 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.521 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.521 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.521 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.521 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.525 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.525 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.525 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.525 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.530 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.531 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.532 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.532 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.533 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.534 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.534 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+18:39:54.534 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+18:39:54.555 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\AppData\Local\Temp\testng-eclipse--2094605658\testng-customsuite.xml
+
+18:39:54.595 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 14 ms.
+18:40:14.116 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:40:14.496 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:40:16.902 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:40:19.580 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@116a2108: 112 ms
+18:40:19.603 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7a93b263: 21 ms
+18:40:19.629 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@6c1832aa: 26 ms
+18:40:19.649 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3971f0fe: 20 ms
+18:40:19.677 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3be4fcc0: 27 ms
+18:40:19.678 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@e1e2e5e: 1 ms
+18:47:07.827 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:47:22.009 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:47:22.478 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:47:25.147 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+18:47:52.741 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+18:48:01.749 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+18:48:02.239 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+18:48:04.802 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+19:08:28.765 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+19:08:39.763 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+19:08:39.978 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+19:08:41.690 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+19:08:42.546 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+21:30:46.410 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+21:31:05.913 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+21:31:06.318 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+21:31:08.499 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+21:31:09.278 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+21:42:42.831 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+21:42:58.432 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+21:42:58.828 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+21:43:02.179 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+21:43:03.806 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+21:44:48.003 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+21:45:02.777 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+21:45:03.133 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+21:45:06.477 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+21:45:07.954 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+21:45:47.863 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+21:45:58.826 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+21:45:59.645 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+21:46:01.149 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+21:46:01.967 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+21:47:21.357 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+21:47:32.479 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+21:47:32.929 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+21:47:35.602 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+21:47:37.259 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+21:52:18.786 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\monisha.mondal\eclipse-workspace\apmex_testsite\testng.xml
+
+21:52:32.954 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+21:52:33.305 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+21:52:35.701 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+21:52:37.188 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+21:56:15.628 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+21:56:15.639 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+21:56:15.646 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.646 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.648 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.656 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.656 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.657 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.661 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+21:56:15.678 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 17 ms.
+21:56:15.679 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.680 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+21:56:15.681 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.681 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.682 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.682 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.685 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.686 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.686 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.686 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.696 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+21:56:15.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+21:56:15.698 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.

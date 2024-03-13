@@ -1,6 +1,4 @@
 package testCases;
-
-
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pageObjects.AddedItemPage;
@@ -13,6 +11,7 @@ import pageObjects.PaymentPage;
 import pageObjects.ProductDetailsPage;
 import pageObjects.ReviewOrderPage;
 import pageObjects.SelectGoldCoinPage;
+import pageObjects.ShipToAddressPage;
 import pageObjects.ShippingOptionsPage;
 //import pageObjects.ViewCartPage;
 import testBase.BaseClass;
@@ -32,7 +31,7 @@ public class TC_004_PaperCheckPaymentTest extends BaseClass {
 			logger.info("Clicked Signin");
 			
 	        LoginPage lp= new LoginPage(driver);
-	        lp.setValidEmail(rb.getString("email")); // valid email, get it from properties file
+	        lp.setValidEmail(rb.getString("email1")); // valid email, get it from properties file
 			logger.info("Providing valid email from config.properties file");
 			lp.setValidPassword(rb.getString("password")); // valid password, get it from properties file
             logger.info("Providing valid password from config.properties file");
@@ -54,28 +53,44 @@ public class TC_004_PaperCheckPaymentTest extends BaseClass {
 			
 			AddedItemPage addedprod= new AddedItemPage(driver);
 			addedprod.clickchckOutNowBtn();
-			//addedprod.clickbgnChckOutBtn();
-			//addedprod.clickcntShoppingBtn();
 			
-			//ViewCartPage viewcart=new ViewCartPage(driver);
-			//viewcart.clickproceedToCheckout();
 			
+			ShipToAddressPage shipAddress=new ShipToAddressPage(driver);
 			ReviewOrderPage rvwpage=new ReviewOrderPage(driver);
-		    rvwpage.clickPaymentEditBtn();
-			
 			PaymentPage paymentPg=new PaymentPage(driver);
 			
-			paymentPg.clickBankWire();
+			String URL=driver.getCurrentUrl();
+			
+			if(URL.contains("https://testsite.apmex.com/opc/buy/shipping")) {
+			
+			shipAddress.clickProceedToPaymentMethod();
+			
+			}
+			
+			else if(URL.contains("https://testsite.apmex.com/opc/buy/revieworder")) {
+				
+				 rvwpage.clickPaymentEditBtn();
+				 
+				 
+			}
+			
+			
+			
+			
+			paymentPg.clickpayPalOption();
+			
 			paymentPg.clickPaperCheck();
+			
+			
+			
 			
 			
 			paymentPg.paperCheckclickProceedToShipping();
 			
 			
-			//paymentPg.bankWireclickProceedToShipping();
-			
 			ShippingOptionsPage shipping=new ShippingOptionsPage(driver);
 			shipping.clickReviewYourOrder();
+			
 			
 			rvwpage.clickPlaceYourOrder();
 			

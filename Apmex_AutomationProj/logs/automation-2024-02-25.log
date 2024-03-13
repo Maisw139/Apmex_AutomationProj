@@ -1,0 +1,498 @@
+18:52:22.305 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+18:52:22.525 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+18:53:06.464 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+18:53:06.831 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+18:53:08.380 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+18:53:09.167 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+18:53:09.273 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+18:53:14.894 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+18:53:37.331 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+18:53:53.161 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+19:36:57.671 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+19:36:57.902 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+19:37:00.013 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+19:37:00.449 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+19:37:00.748 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+19:37:06.592 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+19:37:27.077 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+08:53:11.993 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+08:53:12.213 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+08:53:14.168 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+08:53:15.256 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+08:53:15.386 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+08:53:21.735 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+08:53:55.946 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:01:40.444 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:01:40.821 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:01:43.473 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:01:43.992 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:01:44.278 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:01:47.384 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:02:27.501 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:05:00.469 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:05:00.813 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:05:03.204 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:05:03.651 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:05:03.985 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:05:06.817 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:05:42.230 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:07:59.149 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:07:59.414 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:08:01.172 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:08:01.632 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:08:01.925 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:08:04.883 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:10:08.346 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:12:41.611 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:12:41.926 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:12:44.551 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:12:45.012 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:12:45.282 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:12:48.607 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:14:40.376 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:35:21.821 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:35:22.114 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:35:24.001 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:35:24.541 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:35:24.874 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:35:30.160 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:36:34.166 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:36:58.157 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:36:58.578 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:37:01.727 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:37:02.217 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:37:02.490 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:37:05.668 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:38:56.511 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:41:23.108 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:41:23.309 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:41:25.703 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:41:26.186 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:41:26.488 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:41:29.234 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:43:21.274 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:44:38.778 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:44:39.164 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:44:40.955 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:44:41.349 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:44:41.609 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:44:44.866 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:45:07.443 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:50:07.490 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:50:07.786 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:50:10.634 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:50:11.184 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:50:11.619 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:50:14.723 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:52:05.833 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:56:31.476 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:56:31.788 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:56:33.719 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:56:34.409 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:56:34.541 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:56:38.259 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:58:34.794 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:00:51.071 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:00:52.159 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:00:53.405 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:00:53.877 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:00:54.021 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:00:55.093 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:00:59.109 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:01:26.628 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:01:27.269 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:01:29.282 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:01:29.783 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:01:30.029 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:01:35.145 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:01:55.014 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:05:31.465 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:05:31.751 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:05:33.135 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:05:33.349 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:05:33.488 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:05:36.120 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:07:27.270 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:10:23.657 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:10:24.012 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:10:25.962 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:10:26.725 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:10:26.833 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:10:29.930 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:11:17.849 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:30:22.838 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:30:23.179 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:30:25.050 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:30:25.414 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:30:25.687 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:30:28.715 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:30:33.100 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:30:59.936 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:31:00.291 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:31:02.507 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:31:03.259 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:31:03.397 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:31:06.600 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:31:29.166 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:49:48.004 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:49:48.338 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:49:50.494 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:49:50.855 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:49:50.989 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:49:54.729 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:51:44.933 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:53:00.070 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:53:00.404 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:53:02.081 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:53:02.374 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:53:02.471 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:53:05.704 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:53:38.238 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:57:34.812 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:57:35.879 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:57:37.659 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:57:38.369 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:57:38.506 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:57:41.492 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:59:39.771 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+11:01:57.987 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+11:01:58.284 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+11:02:00.009 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+11:02:00.784 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+11:02:00.939 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+11:02:04.122 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+11:02:33.889 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+12:22:29.159 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+12:22:29.375 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+12:22:39.096 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+12:23:11.629 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+12:23:11.993 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+12:23:15.732 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+12:23:16.545 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+12:23:16.704 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+12:23:20.283 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+12:23:57.563 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+16:21:47.039 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+16:21:47.392 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+16:21:50.278 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+16:21:51.144 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+16:21:51.277 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+16:21:57.773 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+16:22:29.034 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+16:28:58.604 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+16:28:59.012 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+16:29:01.611 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+16:29:02.101 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+16:29:02.378 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+16:29:05.448 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+16:31:07.887 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+16:57:45.690 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+16:57:46.055 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+16:57:48.668 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+16:57:49.193 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+16:57:49.515 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+16:57:54.847 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+16:59:55.750 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:08:31.973 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:08:32.317 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:08:35.145 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:08:35.832 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:08:35.989 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:08:41.556 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:10:42.087 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:11:48.507 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:11:48.920 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:11:50.590 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:11:51.148 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:11:51.486 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:11:54.731 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:12:24.175 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:30:34.056 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:30:34.368 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:30:36.007 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:30:36.447 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:30:36.601 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:30:40.258 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:32:30.661 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:43:21.636 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:43:21.861 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:43:23.970 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:43:24.474 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:43:24.795 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:43:27.359 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:45:19.531 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:49:11.208 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:49:11.993 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:49:14.001 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:49:14.648 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:49:14.751 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:49:18.029 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:51:08.061 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+18:07:19.169 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+18:07:19.385 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+18:07:21.912 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+18:07:22.601 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+18:07:22.714 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+18:07:27.461 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+18:09:18.413 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+18:11:40.310 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+18:11:40.622 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+18:11:42.464 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+18:11:42.993 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+18:11:43.166 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+18:11:45.847 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+18:13:35.463 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+18:14:14.846 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+18:14:15.253 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+18:14:17.244 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+18:14:17.653 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+18:14:17.978 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+18:14:21.140 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+18:17:41.437 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+21:48:52.769 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+21:48:53.086 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+21:48:55.755 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+21:48:56.177 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+21:48:56.525 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+21:49:01.936 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+21:52:29.254 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+21:55:38.079 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+21:55:38.535 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+21:55:40.546 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+21:55:41.183 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+21:55:41.276 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+21:55:47.182 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+21:57:51.291 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:18:35.813 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:18:36.195 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:18:38.239 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:18:38.948 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:18:39.052 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:18:45.168 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:19:54.762 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:20:29.845 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:20:30.369 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:20:33.336 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:20:33.859 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:20:34.135 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:20:40.620 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:24:03.637 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:25:42.274 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:25:42.507 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:25:44.745 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:25:45.262 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:25:45.577 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:25:49.509 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:27:43.540 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:27:45.158 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:27:45.589 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:27:50.051 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:27:50.528 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:27:50.682 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:27:54.874 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:28:17.420 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:33:41.190 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:33:42.195 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:33:44.616 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:33:45.110 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:33:45.436 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:33:49.361 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:34:12.554 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:46:03.435 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:46:03.860 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:46:06.449 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:46:06.908 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:46:07.217 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:46:13.038 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:46:35.193 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:47:38.934 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:47:39.183 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:47:41.322 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:47:41.761 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:47:42.076 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:47:45.556 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:48:11.704 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:54:35.305 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:54:35.970 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:54:37.563 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:54:38.268 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:54:38.423 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:54:42.355 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:55:11.459 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:56:07.918 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:56:08.342 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:56:09.907 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:56:10.552 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:56:10.707 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:56:16.159 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:56:22.307 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:56:49.926 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:56:50.256 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:56:51.912 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:56:52.367 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:56:52.500 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:56:55.842 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:57:20.978 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+22:59:04.658 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+22:59:05.024 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+22:59:07.317 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+22:59:07.858 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+22:59:08.020 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+22:59:11.499 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+22:59:42.940 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+23:25:20.989 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+23:25:21.237 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+23:25:23.904 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+23:25:24.659 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+23:25:24.772 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+23:25:33.945 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+23:27:30.384 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+23:31:55.416 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+23:31:55.769 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+23:31:58.478 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+23:31:58.926 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+23:31:59.313 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+23:32:03.451 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+23:33:37.557 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+08:44:19.177 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+08:44:19.534 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+08:44:21.295 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+08:44:21.776 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+08:44:21.908 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+08:44:31.678 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+08:46:23.304 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+08:57:28.376 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+08:57:28.749 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+08:57:30.596 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+08:57:31.260 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+08:57:31.380 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+08:57:35.436 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+08:59:26.476 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:12:52.026 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:12:52.342 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:12:53.688 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:12:54.267 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:12:54.395 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:12:58.326 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:14:49.591 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:25:26.976 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:25:27.209 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:25:28.940 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:25:29.428 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:25:29.716 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:25:33.681 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:27:24.054 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:32:57.995 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:32:58.281 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:32:59.823 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:33:00.437 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:33:00.572 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:33:04.545 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:34:57.772 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:38:28.657 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:38:28.976 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:38:30.635 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:38:31.305 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:38:31.408 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:38:35.135 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:39:21.634 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:54:03.109 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:54:03.339 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:54:05.413 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:54:06.100 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:54:06.257 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:54:09.935 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+09:56:02.303 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+09:59:24.059 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+09:59:24.575 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+09:59:27.362 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+09:59:27.861 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+09:59:28.259 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+09:59:34.238 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:01:25.428 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+16:49:31.475 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+16:49:31.702 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+16:49:32.798 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+16:49:34.725 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+16:49:34.832 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+16:49:38.852 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+16:51:31.786 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+16:56:33.854 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+16:56:34.064 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+16:56:36.007 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+16:56:36.630 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+16:56:36.753 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+16:56:44.947 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+16:58:36.339 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:00:44.144 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:00:44.408 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:00:48.066 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:00:48.525 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:00:48.803 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:00:52.572 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:02:43.434 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:07:46.585 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:07:46.839 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:07:48.902 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:07:49.297 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:07:49.580 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:07:53.793 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:09:49.828 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+17:29:46.643 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+17:29:46.989 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+17:29:49.123 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+17:29:49.621 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+17:29:49.909 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+17:29:57.196 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+17:31:53.294 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+13:05:34.059 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+13:05:34.466 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+13:05:36.784 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+13:05:37.499 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+13:05:37.603 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+13:05:47.331 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+13:07:44.714 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+13:21:35.284 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+13:21:35.490 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+13:21:37.310 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+13:21:37.799 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+13:21:38.086 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+13:21:41.810 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+13:23:37.548 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+13:36:34.074 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+13:36:34.344 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+13:36:35.541 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+13:36:36.375 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+13:36:36.477 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+13:36:40.363 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+13:38:35.906 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+13:41:19.757 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+13:41:19.968 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+13:41:21.828 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+13:41:22.329 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+13:41:22.652 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+13:41:26.276 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+13:42:06.911 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+14:46:34.716 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+14:46:34.946 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+14:46:36.495 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+14:46:36.967 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+14:46:37.255 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+14:46:43.476 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+14:46:53.028 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+14:47:38.013 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+14:47:38.303 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+14:47:39.432 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+14:47:40.185 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+14:47:40.324 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+14:47:44.444 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+14:49:37.728 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+14:54:37.947 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+14:54:38.351 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+14:54:40.213 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+14:54:40.691 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+14:54:41.012 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+14:54:47.504 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+14:55:33.549 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+15:08:35.884 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+15:08:36.112 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest

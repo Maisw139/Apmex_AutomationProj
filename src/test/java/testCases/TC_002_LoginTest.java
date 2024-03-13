@@ -36,7 +36,7 @@ try {
 		    //lp.setValidEmail("monisha.mondal@apmex.com");
 			//lp.setValidPassword("12345678");
 			
-			lp.setValidEmail(rb.getString("email")); // valid email, get it from properties file
+			lp.setValidEmail(rb.getString("email1")); // valid email, get it from properties file
 			
 			logger.info("Providing valid email from config.properties file");
 

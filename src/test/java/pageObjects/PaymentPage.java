@@ -9,24 +9,27 @@ public class PaymentPage extends BasePage{
 public PaymentPage (WebDriver driver) {
 		
 		super (driver);
-	}	
+	}
+
+@FindBy(xpath=("//span[normalize-space()='PayPal']"))
+WebElement payPalOption;
 	
-@FindBy (xpath="//span[normalize-space()='Bank Wire']")
+@FindBy (xpath=("//header[contains(@class,'drawer-header')]//div/span[contains(text(),'Bank Wire')]"))
 WebElement bankWireOption;
 
-@FindBy (xpath="//span[normalize-space()='Paper Check']") 
+@FindBy (xpath=("//header[contains(@class,'drawer-header')]//div/span[contains(text(),'Paper Check')]"))
 WebElement paperCheckOption;
 
-@FindBy (xpath="//span[normalize-space()='Credit Card']")  
+@FindBy (xpath=("//span[contains(text(),'Credit Card')]"))
 WebElement creditCardOption;
 
 @FindBy(xpath="//a[@onclick=\"OPCCheckout.selectShippingAddress('/OPCCheckout/SelectShippingAddress', '#form-opc-select-shipping');return false;\"]")
 WebElement proceedToPaymentBtn;
 
-@FindBy (xpath="(//a[@class='btn btn-primary'][normalize-space()='Proceed to Shipping Method'])[2]")
+@FindBy (xpath="//form[@id='form-opc-payment-6']//a[@class='btn btn-primary'][normalize-space()='Proceed to Shipping Method']")
 WebElement paperCheckProceedToShipping;
 
-@FindBy(xpath="(//a[@class='btn btn-primary'][normalize-space()='Proceed to Shipping Method'])[1]")
+@FindBy(xpath="//form[@id='form-opc-payment-2']//a[@class='btn btn-primary'][normalize-space()='Proceed to Shipping Method']")
 WebElement bankWireProceedToShipping;
 
 @FindBy (xpath="(//button[normalize-space()='Proceed to Shipping Method'])[1]")//(//a[@class='card-select-header-title'])[1]
@@ -49,6 +52,12 @@ WebElement cvvCode;
 
 @FindBy (xpath="(//a[@class='card-select-header-title'])[1]")
 WebElement existingCC;
+
+
+public void clickpayPalOption() {
+	
+	payPalOption.click();
+}
 
 
 

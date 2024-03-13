@@ -12,6 +12,7 @@ import pageObjects.PaymentPage;
 import pageObjects.ProductDetailsPage;
 import pageObjects.ReviewOrderPage;
 import pageObjects.SearchProductPage;
+import pageObjects.ShipToAddressPage;
 import pageObjects.ShippingOptionsPage;
 import testBase.BaseClass;
 
@@ -33,7 +34,7 @@ public class TC_005_BankWirePaymentTest extends BaseClass {
 			logger.info("Clicked Signin");
 			
 	        LoginPage lp= new LoginPage(driver);
-	        lp.setValidEmail(rb.getString("email")); // valid email, get it from properties file
+	        lp.setValidEmail(rb.getString("email1")); // valid email, get it from properties file
 			logger.info("Providing valid email from config.properties file");
 			lp.setValidPassword(rb.getString("password")); // valid password, get it from properties file
             logger.info("Providing valid password from config.properties file");
@@ -57,20 +58,32 @@ public class TC_005_BankWirePaymentTest extends BaseClass {
 			
 			AddedItemPage addedprod= new AddedItemPage(driver);
 			addedprod.clickchckOutNowBtn();
-			//addedprod.clickbgnChckOutBtn();
-			//addedprod.clickcntShoppingBtn();
 			
-			//ViewCartPage viewcart=new ViewCartPage(driver);
-			//viewcart.clickproceedToCheckout();
-			
+			ShipToAddressPage shipAddress=new ShipToAddressPage(driver);
 			ReviewOrderPage rvwpage=new ReviewOrderPage(driver);
-		    rvwpage.clickPaymentEditBtn();
-			
 			PaymentPage paymentPg=new PaymentPage(driver);
+			
+			String URL=driver.getCurrentUrl();
+			
+			if(URL.contains("https://testsite.apmex.com/opc/buy/shipping")) {
+			
+			shipAddress.clickProceedToPaymentMethod();
+			
+			}
+			
+			else if(URL.contains("https://testsite.apmex.com/opc/buy/revieworder")) {
+				
+				 rvwpage.clickPaymentEditBtn();
+				
+				 
+				
+			}
 			
 			
 			paymentPg.clickPaperCheck();
 			paymentPg.clickBankWire();
+			
+		
 			
 			
 			paymentPg.bankWireclickProceedToShipping();

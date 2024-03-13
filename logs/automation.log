@@ -17,3 +17,230 @@
 19:06:14.894 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
 19:06:22.442 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
 19:07:42.097 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+10:15:39.110 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+10:15:39.430 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+10:15:41.850 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+10:15:42.495 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+10:15:42.624 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+10:15:56.912 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+10:16:27.420 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+11:20:28.509 [main] INFO  testCases.TC_007_BrokenLinksTest - Launching the application.
+11:20:28.859 [main] INFO  testCases.TC_007_BrokenLinksTest - Starting TC_007_BrokenLinksTest
+11:20:31.412 [main] INFO  testCases.TC_007_BrokenLinksTest - Clicked Signin
+11:20:31.782 [main] INFO  testCases.TC_007_BrokenLinksTest - Providing valid email from config.properties file
+11:20:31.921 [main] INFO  testCases.TC_007_BrokenLinksTest - Providing valid password from config.properties file
+11:20:34.790 [main] INFO  testCases.TC_007_BrokenLinksTest - clicked login button
+11:21:28.601 [main] INFO  testCases.TC_007_BrokenLinksTest - Closing the application
+11:28:51.689 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+11:28:51.970 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+11:28:54.624 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+11:28:54.635 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+11:29:18.876 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+11:29:18.965 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+11:29:18.965 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+11:29:18.972 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+11:29:19.013 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:29:27.117 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:29:27.262 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:29:28.730 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:29:29.666 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:29:35.857 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Launching the application.
+11:29:37.805 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+11:29:44.190 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+11:29:44.199 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+11:31:18.427 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+11:31:18.429 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Closing the application
+11:31:26.088 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Launching the application.
+11:31:26.234 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Starting TC_004_PaperCheckPaymentTest
+11:31:27.909 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Clicked Signin
+11:31:29.223 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Closing the application
+11:31:39.231 [main] INFO  testCases.TC_005_BankWirePaymentTest - Launching the application.
+11:31:39.495 [main] INFO  testCases.TC_005_BankWirePaymentTest - Starting TC_005_BankWirePaymentTest
+11:31:41.135 [main] INFO  testCases.TC_005_BankWirePaymentTest - Clicked Signin
+11:31:41.904 [main] INFO  testCases.TC_005_BankWirePaymentTest - Closing the application
+11:36:44.013 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+11:36:44.438 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+11:36:47.843 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+11:36:47.852 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+11:37:11.065 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:37:15.241 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:37:18.677 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Launching the application.
+11:37:22.995 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Launching the application.
+11:37:26.715 [main] INFO  testCases.TC_005_BankWirePaymentTest - Launching the application.
+11:37:26.756 [main] INFO  testCases.TC_005_BankWirePaymentTest - Starting TC_005_BankWirePaymentTest
+11:37:26.815 [main] INFO  testCases.TC_005_BankWirePaymentTest - Closing the application
+11:37:47.635 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+11:37:48.292 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+11:37:52.179 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+11:37:52.194 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+11:38:15.113 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+11:38:15.199 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+11:38:15.200 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+11:38:15.207 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+11:38:15.252 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:38:23.495 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:38:23.653 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:38:25.800 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:38:26.989 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:38:34.487 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Launching the application.
+11:38:37.218 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+11:38:44.639 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+11:38:44.645 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+11:39:11.651 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+11:39:11.658 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Closing the application
+11:39:15.285 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Launching the application.
+11:39:18.109 [main] INFO  testCases.TC_005_BankWirePaymentTest - Launching the application.
+11:39:20.927 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+11:39:23.744 [main] INFO  testCases.TC_007_BrokenLinksTest - Launching the application.
+11:39:26.786 [main] INFO  testCases.TC_008_ForgotPasswordTest - Launching the application.
+11:39:29.710 [main] INFO  testCases.TC_009_AddToFavorites - Launching the application.
+11:39:29.783 [main] INFO  testCases.TC_009_AddToFavorites - Closing the application
+11:39:47.891 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+11:39:49.649 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+11:39:52.656 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+11:39:52.661 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+11:40:16.073 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+11:40:16.192 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+11:40:16.192 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+11:40:16.197 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+11:40:16.316 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:40:26.023 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:40:26.177 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:40:28.221 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:40:28.895 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+11:40:32.665 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Launching the application.
+12:09:58.923 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+12:09:59.148 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+12:10:02.040 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+12:10:02.534 [main] INFO  testCases.TC_002_LoginTest - Providing valid email from config.properties file
+12:10:02.840 [main] INFO  testCases.TC_002_LoginTest - Providing valid password from config.properties file
+12:10:05.265 [main] INFO  testCases.TC_002_LoginTest - clicked login button
+12:10:05.533 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+12:10:41.460 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+12:10:41.637 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+12:10:44.762 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+12:10:44.767 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+12:11:08.631 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+12:11:08.769 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+12:11:08.770 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+12:11:08.774 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+12:11:08.880 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+12:11:17.574 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+12:11:17.731 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+12:11:19.728 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+12:11:20.221 [main] INFO  testCases.TC_002_LoginTest - Providing valid email from config.properties file
+12:11:20.519 [main] INFO  testCases.TC_002_LoginTest - Providing valid password from config.properties file
+12:11:22.247 [main] INFO  testCases.TC_002_LoginTest - clicked login button
+12:11:22.346 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+12:11:28.106 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Launching the application.
+12:11:30.704 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+12:11:37.209 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+12:11:37.218 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+12:13:10.448 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+12:13:10.452 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Closing the application
+12:13:17.450 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Launching the application.
+12:13:17.653 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Starting TC_004_PaperCheckPaymentTest
+12:13:20.176 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Clicked Signin
+12:13:20.617 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Providing valid email from config.properties file
+12:13:20.921 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Providing valid password from config.properties file
+12:13:22.302 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - clicked login button
+12:13:53.115 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Closing the application
+12:13:59.901 [main] INFO  testCases.TC_005_BankWirePaymentTest - Launching the application.
+12:14:00.354 [main] INFO  testCases.TC_005_BankWirePaymentTest - Starting TC_005_BankWirePaymentTest
+12:14:03.058 [main] INFO  testCases.TC_005_BankWirePaymentTest - Clicked Signin
+12:14:03.575 [main] INFO  testCases.TC_005_BankWirePaymentTest - Providing valid email from config.properties file
+12:14:03.734 [main] INFO  testCases.TC_005_BankWirePaymentTest - Providing valid password from config.properties file
+12:14:06.115 [main] INFO  testCases.TC_005_BankWirePaymentTest - clicked login button
+12:14:31.402 [main] INFO  testCases.TC_005_BankWirePaymentTest - Closing the application
+12:14:39.287 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+12:14:39.457 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+12:14:41.490 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+12:14:42.049 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+12:14:42.411 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+12:14:52.450 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+12:15:41.984 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+12:15:49.363 [main] INFO  testCases.TC_007_BrokenLinksTest - Launching the application.
+12:15:49.523 [main] INFO  testCases.TC_007_BrokenLinksTest - Starting TC_007_BrokenLinksTest
+12:15:51.805 [main] INFO  testCases.TC_007_BrokenLinksTest - Clicked Signin
+12:15:52.261 [main] INFO  testCases.TC_007_BrokenLinksTest - Providing valid email from config.properties file
+12:15:52.635 [main] INFO  testCases.TC_007_BrokenLinksTest - Providing valid password from config.properties file
+12:15:54.541 [main] INFO  testCases.TC_007_BrokenLinksTest - clicked login button
+12:16:47.794 [main] INFO  testCases.TC_007_BrokenLinksTest - Closing the application
+12:16:54.124 [main] INFO  testCases.TC_008_ForgotPasswordTest - Launching the application.
+12:17:00.422 [main] INFO  testCases.TC_008_ForgotPasswordTest - Closing the application
+12:17:08.581 [main] INFO  testCases.TC_009_AddToFavorites - Launching the application.
+12:17:10.224 [main] INFO  testCases.TC_009_AddToFavorites - Clicked Signin
+12:17:10.912 [main] INFO  testCases.TC_009_AddToFavorites - Providing valid email from config.properties file
+12:17:11.036 [main] INFO  testCases.TC_009_AddToFavorites - Providing valid password from config.properties file
+12:17:12.791 [main] INFO  testCases.TC_009_AddToFavorites - clicked login button
+12:17:26.861 [main] INFO  testCases.TC_009_AddToFavorites - Closing the application
+12:17:34.395 [main] INFO  testCases.TC_010_PriceAlertTest - Launching the application.
+12:17:37.371 [main] INFO  testCases.TC_010_PriceAlertTest - Clicked Signin
+12:17:37.916 [main] INFO  testCases.TC_010_PriceAlertTest - Providing valid email from config.properties file
+12:17:38.249 [main] INFO  testCases.TC_010_PriceAlertTest - Providing valid password from config.properties file
+12:17:40.188 [main] INFO  testCases.TC_010_PriceAlertTest - clicked login button
+12:18:26.694 [main] INFO  testCases.TC_010_PriceAlertTest - Closing the application
+12:21:25.888 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+12:21:26.095 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+12:21:28.744 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+12:21:28.749 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+12:21:51.765 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+12:21:51.893 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+12:21:51.894 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+12:21:51.900 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+12:21:51.983 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+12:21:59.447 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+12:21:59.610 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+12:22:01.932 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+12:22:02.475 [main] INFO  testCases.TC_002_LoginTest - Providing valid email from config.properties file
+12:22:02.799 [main] INFO  testCases.TC_002_LoginTest - Providing valid password from config.properties file
+12:22:04.599 [main] INFO  testCases.TC_002_LoginTest - clicked login button
+12:22:04.968 [main] INFO  testCases.TC_002_LoginTest - Closing the application
+12:22:11.246 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Launching the application.
+12:22:13.555 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+12:22:19.945 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+12:22:19.951 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Starting TC_003_LoginDataDrivenTest 
+12:23:55.076 [main] INFO  testCases.TC_003_ValidInvalidLoginTest -  Finished TC_003_LoginDataDrivenTest 
+12:23:55.079 [main] INFO  testCases.TC_003_ValidInvalidLoginTest - Closing the application
+12:24:03.341 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Launching the application.
+12:24:03.496 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Starting TC_004_PaperCheckPaymentTest
+12:24:04.322 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Clicked Signin
+12:24:06.827 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Providing valid email from config.properties file
+12:24:07.140 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Providing valid password from config.properties file
+12:24:09.130 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - clicked login button
+12:24:50.175 [main] INFO  testCases.TC_004_PaperCheckPaymentTest - Closing the application
+12:24:56.850 [main] INFO  testCases.TC_005_BankWirePaymentTest - Launching the application.
+12:24:57.284 [main] INFO  testCases.TC_005_BankWirePaymentTest - Starting TC_005_BankWirePaymentTest
+12:24:59.355 [main] INFO  testCases.TC_005_BankWirePaymentTest - Clicked Signin
+12:25:00.282 [main] INFO  testCases.TC_005_BankWirePaymentTest - Providing valid email from config.properties file
+12:25:00.457 [main] INFO  testCases.TC_005_BankWirePaymentTest - Providing valid password from config.properties file
+12:25:02.526 [main] INFO  testCases.TC_005_BankWirePaymentTest - clicked login button
+12:25:29.477 [main] INFO  testCases.TC_005_BankWirePaymentTest - Closing the application
+12:25:35.308 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Launching the application.
+12:25:36.015 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Starting TC_006_CreditCardPaymentTest
+12:25:38.782 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Clicked Signin
+12:25:39.197 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid email from config.properties file
+12:25:39.357 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Providing valid password from config.properties file
+12:25:56.167 [main] INFO  testCases.TC_006_CreditCardPaymentTest - clicked login button
+12:26:40.383 [main] INFO  testCases.TC_006_CreditCardPaymentTest - Closing the application
+12:26:48.200 [main] INFO  testCases.TC_007_BrokenLinksTest - Launching the application.
+12:26:48.379 [main] INFO  testCases.TC_007_BrokenLinksTest - Starting TC_007_BrokenLinksTest
+12:26:50.770 [main] INFO  testCases.TC_007_BrokenLinksTest - Clicked Signin
+12:26:51.188 [main] INFO  testCases.TC_007_BrokenLinksTest - Providing valid email from config.properties file
+12:26:51.336 [main] INFO  testCases.TC_007_BrokenLinksTest - Providing valid password from config.properties file
+12:26:53.123 [main] INFO  testCases.TC_007_BrokenLinksTest - clicked login button
+12:27:43.478 [main] INFO  testCases.TC_007_BrokenLinksTest - Closing the application
+12:27:51.501 [main] INFO  testCases.TC_008_ForgotPasswordTest - Launching the application.
+12:27:56.869 [main] INFO  testCases.TC_008_ForgotPasswordTest - Closing the application
+12:28:03.393 [main] INFO  testCases.TC_009_AddToFavorites - Launching the application.
+12:28:06.329 [main] INFO  testCases.TC_009_AddToFavorites - Clicked Signin
+12:28:06.536 [main] INFO  testCases.TC_009_AddToFavorites - Providing valid email from config.properties file
+12:28:06.700 [main] INFO  testCases.TC_009_AddToFavorites - Providing valid password from config.properties file
+12:28:08.822 [main] INFO  testCases.TC_009_AddToFavorites - clicked login button
+12:28:23.362 [main] INFO  testCases.TC_009_AddToFavorites - Closing the application
+12:28:31.611 [main] INFO  testCases.TC_010_PriceAlertTest - Launching the application.
+12:28:33.589 [main] INFO  testCases.TC_010_PriceAlertTest - Clicked Signin
+12:28:33.790 [main] INFO  testCases.TC_010_PriceAlertTest - Providing valid email from config.properties file
+12:28:34.032 [main] INFO  testCases.TC_010_PriceAlertTest - Providing valid password from config.properties file
+12:28:35.889 [main] INFO  testCases.TC_010_PriceAlertTest - clicked login button
+12:28:47.067 [main] INFO  testCases.TC_010_PriceAlertTest - Closing the application

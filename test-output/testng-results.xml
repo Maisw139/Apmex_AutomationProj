@@ -1,114 +1,283 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-03-05T19:23:43 CST" name="Suite" finished-at="2024-03-05T19:25:38 CST" duration-ms="114493">
+  <suite started-at="2024-03-13T12:21:13 CDT" name="Suite" finished-at="2024-03-13T12:28:47 CDT" duration-ms="454260">
     <groups>
-      <group name="ErrorHandling">
-        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@39655d3e]" name="submitOrder" class="SeleniumFrameWorkDesign.tests.SubmitOrderTest"/>
-      </group> <!-- ErrorHandling -->
-      <group name="Purchase">
-        <method signature="SubmitOrderTest.submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@39655d3e]" name="submitOrder" class="SeleniumFrameWorkDesign.tests.SubmitOrderTest"/>
-      </group> <!-- Purchase -->
+      <group name="Master">
+        <method signature="TC_001_AccountRegistrationTest.test_account_Registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@1283bb96]" name="test_account_Registration" class="testCases.TC_001_AccountRegistrationTest"/>
+        <method signature="TC_002_LoginTest.test_Login()[pri:0, instance:testCases.TC_002_LoginTest@2a3b5b47]" name="test_Login" class="testCases.TC_002_LoginTest"/>
+        <method signature="TC_004_PaperCheckPaymentTest.test_PaperCheckPayment()[pri:0, instance:testCases.TC_004_PaperCheckPaymentTest@35d019a3]" name="test_PaperCheckPayment" class="testCases.TC_004_PaperCheckPaymentTest"/>
+        <method signature="TC_005_BankWirePaymentTest.test_BankWirePayment()[pri:0, instance:testCases.TC_005_BankWirePaymentTest@689604d9]" name="test_BankWirePayment" class="testCases.TC_005_BankWirePaymentTest"/>
+        <method signature="TC_006_CreditCardPaymentTest.test_CreditCardPayment()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@18078bef]" name="test_CreditCardPayment" class="testCases.TC_006_CreditCardPaymentTest"/>
+        <method signature="TC_007_BrokenLinksTest.test_BrokenLinks()[pri:0, instance:testCases.TC_007_BrokenLinksTest@799f10e1]" name="test_BrokenLinks" class="testCases.TC_007_BrokenLinksTest"/>
+        <method signature="TC_008_ForgotPasswordTest.test_ForgotPassword()[pri:0, instance:testCases.TC_008_ForgotPasswordTest@3023df74]" name="test_ForgotPassword" class="testCases.TC_008_ForgotPasswordTest"/>
+        <method signature="TC_009_AddToFavorites.test_AddToFavorites()[pri:0, instance:testCases.TC_009_AddToFavorites@313ac989]" name="test_AddToFavorites" class="testCases.TC_009_AddToFavorites"/>
+        <method signature="TC_010_PriceAlertTest.test_AddToFavorites()[pri:0, instance:testCases.TC_010_PriceAlertTest@4562e04d]" name="test_AddToFavorites" class="testCases.TC_010_PriceAlertTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC_002_LoginTest.test_Login()[pri:0, instance:testCases.TC_002_LoginTest@2a3b5b47]" name="test_Login" class="testCases.TC_002_LoginTest"/>
+        <method signature="TC_004_PaperCheckPaymentTest.test_PaperCheckPayment()[pri:0, instance:testCases.TC_004_PaperCheckPaymentTest@35d019a3]" name="test_PaperCheckPayment" class="testCases.TC_004_PaperCheckPaymentTest"/>
+        <method signature="TC_005_BankWirePaymentTest.test_BankWirePayment()[pri:0, instance:testCases.TC_005_BankWirePaymentTest@689604d9]" name="test_BankWirePayment" class="testCases.TC_005_BankWirePaymentTest"/>
+        <method signature="TC_006_CreditCardPaymentTest.test_CreditCardPayment()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@18078bef]" name="test_CreditCardPayment" class="testCases.TC_006_CreditCardPaymentTest"/>
+        <method signature="TC_007_BrokenLinksTest.test_BrokenLinks()[pri:0, instance:testCases.TC_007_BrokenLinksTest@799f10e1]" name="test_BrokenLinks" class="testCases.TC_007_BrokenLinksTest"/>
+        <method signature="TC_008_ForgotPasswordTest.test_ForgotPassword()[pri:0, instance:testCases.TC_008_ForgotPasswordTest@3023df74]" name="test_ForgotPassword" class="testCases.TC_008_ForgotPasswordTest"/>
+        <method signature="TC_009_AddToFavorites.test_AddToFavorites()[pri:0, instance:testCases.TC_009_AddToFavorites@313ac989]" name="test_AddToFavorites" class="testCases.TC_009_AddToFavorites"/>
+        <method signature="TC_010_PriceAlertTest.test_AddToFavorites()[pri:0, instance:testCases.TC_010_PriceAlertTest@4562e04d]" name="test_AddToFavorites" class="testCases.TC_010_PriceAlertTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC_001_AccountRegistrationTest.test_account_Registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@1283bb96]" name="test_account_Registration" class="testCases.TC_001_AccountRegistrationTest"/>
+      </group> <!-- Regression -->
     </groups>
-    <test started-at="2024-03-05T19:23:43 CST" name="Submit Order Test" finished-at="2024-03-05T19:25:38 CST" duration-ms="114493">
-      <class name="SeleniumFrameWorkDesign.tests.SubmitOrderTest">
-        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SeleniumFrameWorkDesign.tests.SubmitOrderTest@39655d3e]" started-at="2024-03-05T19:23:44 CST" name="submitOrder" data-provider="getData" finished-at="2024-03-05T19:25:38 CST" duration-ms="113965" status="FAIL">
+    <test started-at="2024-03-13T12:21:13 CDT" name="Test" finished-at="2024-03-13T12:28:47 CDT" duration-ms="454260">
+      <class name="testCases.TC_009_AddToFavorites">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_009_AddToFavorites@313ac989]" started-at="2024-03-13T12:27:57 CDT" name="setup" finished-at="2024-03-13T12:28:04 CDT" duration-ms="6607" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{lastName=Sharma, product=1 oz Gold Bar - PAMP Suisse (In Assay), CVV=321, Apt=13M, city=okc, cc_ExpDate=02/25, mobile=1234567890, cc_name=Anu, Addr=5300 W Memorial Rd, zipcode=73142, firstName=Anu, password=August!1982, State=OK, Ctry=US, cc_number=4111 1111 1111 1111, email=anubhooti.sharma@apmex.com}]]>
+                <![CDATA[chrome]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.NoSuchElementException">
-            <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='modal-showReviewPopup']//button[@class='close']"}
-  (Session info: chrome=122.0.6261.95)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.7'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [2cf3768ffd24279b47f91e1845a8f3e7, findElement {using=xpath, value=//div[@id='modal-showReviewPopup']//button[@class='close']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 122.0.6261.95, chrome: {chromedriverVersion: 121.0.6167.184 (057a8ae7deb..., userDataDir: C:\Users\ANUBHO~1.SHA\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53042}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53042/devtoo..., se:cdpVersion: 122.0.6261.95, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 2cf3768ffd24279b47f91e1845a8f3e7]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='modal-showReviewPopup']//button[@class='close']"}
-  (Session info: chrome=122.0.6261.95)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Build info: version: '4.16.1', revision: '9b4c83354e'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.7'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [2cf3768ffd24279b47f91e1845a8f3e7, findElement {using=xpath, value=//div[@id='modal-showReviewPopup']//button[@class='close']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 122.0.6261.95, chrome: {chromedriverVersion: 121.0.6167.184 (057a8ae7deb..., userDataDir: C:\Users\ANUBHO~1.SHA\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53042}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53042/devtoo..., se:cdpVersion: 122.0.6261.95, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 2cf3768ffd24279b47f91e1845a8f3e7
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:523)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:360)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:354)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy14.getWrappedElement(Unknown Source)
-at org.openqa.selenium.remote.internal.WebElementToJsonConverter.apply(WebElementToJsonConverter.java:51)
-at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
-at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:992)
-at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
-at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
-at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
-at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
-at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
-at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:466)
-at SeleniumFrameWorkDesign.AbstractComponents.AbstractComponents1.moveTo(AbstractComponents1.java:142)
-at SeleniumFrameWorkDesign.pageObjects.OrderInfoPage.closeOrderTrackingPopup(OrderInfoPage.java:66)
-at SeleniumFrameWorkDesign.tests.SubmitOrderTest.submitOrder(SubmitOrderTest.java:81)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:848)
-at org.testng.TestRunner.run(TestRunner.java:621)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
-at org.testng.TestNG.runSuites(TestNG.java:1114)
-at org.testng.TestNG.run(TestNG.java:1082)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- submitOrder -->
-      </class> <!-- SeleniumFrameWorkDesign.tests.SubmitOrderTest -->
-    </test> <!-- Submit Order Test -->
+        </test-method> <!-- setup -->
+        <test-method signature="test_AddToFavorites()[pri:0, instance:testCases.TC_009_AddToFavorites@313ac989]" started-at="2024-03-13T12:28:04 CDT" name="test_AddToFavorites" finished-at="2024-03-13T12:28:23 CDT" duration-ms="19265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_AddToFavorites -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_009_AddToFavorites@313ac989]" started-at="2024-03-13T12:28:23 CDT" name="tearDown" finished-at="2024-03-13T12:28:24 CDT" duration-ms="734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_009_AddToFavorites -->
+      <class name="testCases.TC_001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_001_AccountRegistrationTest@1283bb96]" started-at="2024-03-13T12:21:13 CDT" name="setup" finished-at="2024-03-13T12:21:26 CDT" duration-ms="12180" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_account_Registration()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@1283bb96]" started-at="2024-03-13T12:21:26 CDT" name="test_account_Registration" finished-at="2024-03-13T12:21:51 CDT" duration-ms="25826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_account_Registration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_001_AccountRegistrationTest@1283bb96]" started-at="2024-03-13T12:21:51 CDT" name="tearDown" finished-at="2024-03-13T12:21:52 CDT" duration-ms="680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_001_AccountRegistrationTest -->
+      <class name="testCases.TC_007_BrokenLinksTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_007_BrokenLinksTest@799f10e1]" started-at="2024-03-13T12:26:41 CDT" name="setup" finished-at="2024-03-13T12:26:48 CDT" duration-ms="7112" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_BrokenLinks()[pri:0, instance:testCases.TC_007_BrokenLinksTest@799f10e1]" started-at="2024-03-13T12:26:48 CDT" name="test_BrokenLinks" finished-at="2024-03-13T12:27:43 CDT" duration-ms="55109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_BrokenLinks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_007_BrokenLinksTest@799f10e1]" started-at="2024-03-13T12:27:43 CDT" name="tearDown" finished-at="2024-03-13T12:27:44 CDT" duration-ms="568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_007_BrokenLinksTest -->
+      <class name="testCases.TC_002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_002_LoginTest@2a3b5b47]" started-at="2024-03-13T12:21:52 CDT" name="setup" finished-at="2024-03-13T12:21:59 CDT" duration-ms="6938" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_Login()[pri:0, instance:testCases.TC_002_LoginTest@2a3b5b47]" started-at="2024-03-13T12:21:59 CDT" name="test_Login" finished-at="2024-03-13T12:22:04 CDT" duration-ms="5365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_Login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_002_LoginTest@2a3b5b47]" started-at="2024-03-13T12:22:04 CDT" name="tearDown" finished-at="2024-03-13T12:22:05 CDT" duration-ms="532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_002_LoginTest -->
+      <class name="testCases.TC_005_BankWirePaymentTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_005_BankWirePaymentTest@689604d9]" started-at="2024-03-13T12:24:50 CDT" name="setup" finished-at="2024-03-13T12:24:57 CDT" duration-ms="6296" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_BankWirePayment()[pri:0, instance:testCases.TC_005_BankWirePaymentTest@689604d9]" started-at="2024-03-13T12:24:57 CDT" name="test_BankWirePayment" finished-at="2024-03-13T12:25:29 CDT" duration-ms="32186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_BankWirePayment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_005_BankWirePaymentTest@689604d9]" started-at="2024-03-13T12:25:29 CDT" name="tearDown" finished-at="2024-03-13T12:25:30 CDT" duration-ms="720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_005_BankWirePaymentTest -->
+      <class name="testCases.TC_006_CreditCardPaymentTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@18078bef]" started-at="2024-03-13T12:25:30 CDT" name="setup" finished-at="2024-03-13T12:25:36 CDT" duration-ms="5814" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_CreditCardPayment()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@18078bef]" started-at="2024-03-13T12:25:36 CDT" name="test_CreditCardPayment" finished-at="2024-03-13T12:26:40 CDT" duration-ms="64370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_CreditCardPayment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_006_CreditCardPaymentTest@18078bef]" started-at="2024-03-13T12:26:40 CDT" name="tearDown" finished-at="2024-03-13T12:26:41 CDT" duration-ms="869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_006_CreditCardPaymentTest -->
+      <class name="testCases.TC_008_ForgotPasswordTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_008_ForgotPasswordTest@3023df74]" started-at="2024-03-13T12:27:44 CDT" name="setup" finished-at="2024-03-13T12:27:51 CDT" duration-ms="7666" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_ForgotPassword()[pri:0, instance:testCases.TC_008_ForgotPasswordTest@3023df74]" started-at="2024-03-13T12:27:51 CDT" name="test_ForgotPassword" finished-at="2024-03-13T12:27:56 CDT" duration-ms="5146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_ForgotPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_008_ForgotPasswordTest@3023df74]" started-at="2024-03-13T12:27:56 CDT" name="tearDown" finished-at="2024-03-13T12:27:57 CDT" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_008_ForgotPasswordTest -->
+      <class name="testCases.TC_003_ValidInvalidLoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_003_ValidInvalidLoginTest@55b699ef]" started-at="2024-03-13T12:22:05 CDT" name="setup" finished-at="2024-03-13T12:22:11 CDT" duration-ms="5914" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_ValidInvalidLoginTest@55b699ef]" started-at="2024-03-13T12:22:13 CDT" name="test_LoginDDT" data-provider="LoginData" finished-at="2024-03-13T12:22:19 CDT" duration-ms="6394" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[monisha.mondal@apmex.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345678]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_LoginDDT -->
+        <test-method signature="test_LoginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_003_ValidInvalidLoginTest@55b699ef]" started-at="2024-03-13T12:22:19 CDT" name="test_LoginDDT" data-provider="LoginData" finished-at="2024-03-13T12:23:55 CDT" duration-ms="95128" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[monisha.mondal@apmex.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456789]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_LoginDDT -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_003_ValidInvalidLoginTest@55b699ef]" started-at="2024-03-13T12:23:55 CDT" name="tearDown" finished-at="2024-03-13T12:23:55 CDT" duration-ms="695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_003_ValidInvalidLoginTest -->
+      <class name="testCases.TC_004_PaperCheckPaymentTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_004_PaperCheckPaymentTest@35d019a3]" started-at="2024-03-13T12:23:55 CDT" name="setup" finished-at="2024-03-13T12:24:03 CDT" duration-ms="7718" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_PaperCheckPayment()[pri:0, instance:testCases.TC_004_PaperCheckPaymentTest@35d019a3]" started-at="2024-03-13T12:24:03 CDT" name="test_PaperCheckPayment" finished-at="2024-03-13T12:24:50 CDT" duration-ms="46661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_PaperCheckPayment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_004_PaperCheckPaymentTest@35d019a3]" started-at="2024-03-13T12:24:50 CDT" name="tearDown" finished-at="2024-03-13T12:24:50 CDT" duration-ms="811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_004_PaperCheckPaymentTest -->
+      <class name="testCases.TC_010_PriceAlertTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC_010_PriceAlertTest@4562e04d]" started-at="2024-03-13T12:28:24 CDT" name="setup" finished-at="2024-03-13T12:28:31 CDT" duration-ms="7748" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_AddToFavorites()[pri:0, instance:testCases.TC_010_PriceAlertTest@4562e04d]" started-at="2024-03-13T12:28:31 CDT" name="test_AddToFavorites" finished-at="2024-03-13T12:28:47 CDT" duration-ms="15222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_AddToFavorites -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_010_PriceAlertTest@4562e04d]" started-at="2024-03-13T12:28:47 CDT" name="tearDown" finished-at="2024-03-13T12:28:47 CDT" duration-ms="756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_010_PriceAlertTest -->
+    </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

@@ -57,6 +57,9 @@ public class TC_006_CreditCardPaymentTest extends BaseClass {
 			srchprod.clickSearchBtn();
 			
 			ProductDetailsPage proddetails= new ProductDetailsPage(driver);
+			proddetails.clearProdQuantity();
+			proddetails.enterProdQuantity();
+			
 			proddetails.clickAddToCartBtn();
 			
 			AddedItemPage addedprod= new AddedItemPage(driver);
@@ -79,20 +82,44 @@ public class TC_006_CreditCardPaymentTest extends BaseClass {
 			ViewCartPage viewcart=new ViewCartPage(driver);
 			viewcart.clickproceedToCheckout();
 			
-			ShipToAddressPage shiptoaddress=new ShipToAddressPage(driver);
+			/*ShipToAddressPage shiptoaddress=new ShipToAddressPage(driver);
 			shiptoaddress.clickProceedToPaymentMethod();
 			
 			
 			ReviewOrderPage rvwpage=new ReviewOrderPage(driver);
 		    
 			
+			PaymentPage paymentPg=new PaymentPage(driver);*/
+			
+			ShipToAddressPage shipAddress=new ShipToAddressPage(driver);
+			ReviewOrderPage rvwpage=new ReviewOrderPage(driver);
 			PaymentPage paymentPg=new PaymentPage(driver);
+			
+			String URL=driver.getCurrentUrl();
+			
+			if(URL.contains("https://testsite.apmex.com/opc/buy/shipping")) {
+			
+			shipAddress.clickProceedToPaymentMethod();
+			
+			}
+			
+			else if(URL.contains("https://testsite.apmex.com/opc/buy/revieworder")) {
+				
+				 rvwpage.clickPaymentEditBtn();
+				 
+				 
+				
+			}
+			
+			
+				
 			
 			paymentPg.clickBankWire();
 			
-			
 			paymentPg.clickCreditCard();
 			
+			
+		
 			
 			paymentPg.ClickAddNewCreditCard();
 			

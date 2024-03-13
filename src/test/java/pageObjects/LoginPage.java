@@ -25,8 +25,12 @@ public class LoginPage extends BasePage {
 	@FindBy(xpath="//button[normalize-space()='Login']")
 	WebElement btnLogin;
 	
-	@FindBy (xpath="//h2[normalize-space()='Welcome Back!']") //
+	@FindBy (xpath="//h2[normalize-space()='Welcome Back!']") 
 	WebElement pageMsgConfirmation;
+	
+	
+	@FindBy (xpath="//a[normalize-space()='Forgot your password?']")
+	WebElement forgotPassword;
 	
 	
 	
@@ -68,6 +72,15 @@ public class LoginPage extends BasePage {
 				
 			}
 
+	
+	public void clickForgotPassword() {
+		
+		forgotPassword.click();
+		
+		
+		
+	}
+	
 	
 	
 	
