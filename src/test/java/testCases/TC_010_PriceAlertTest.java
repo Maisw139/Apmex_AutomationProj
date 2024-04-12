@@ -15,7 +15,7 @@ public class TC_010_PriceAlertTest extends BaseClass {
 	
 	@Test (groups= {"Sanity", "Master"})
 	
-	public void test_AddToFavorites() {
+	public void test_PriceAlert() {
 		
 		
 		HomePage hp = new HomePage(driver);

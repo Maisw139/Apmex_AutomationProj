@@ -13,10 +13,10 @@ public class HomePage extends BasePage {
 	
 	//Web Elements
 	
-	@FindBy(linkText="Create Account")
+	@FindBy(xpath="//a[normalize-space()='Create Account']")
 	WebElement createacc;
 	
-	@FindBy(linkText="Sign In")// signin link 
+	@FindBy(linkText="Sign In")// sign in link 
 	WebElement linkSignin;
 	
 	@FindBy(xpath="//li[normalize-space()='The email or password provided is incorrect.']")

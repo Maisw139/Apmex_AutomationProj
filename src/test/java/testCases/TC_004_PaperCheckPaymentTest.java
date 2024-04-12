@@ -67,17 +67,14 @@ public class TC_004_PaperCheckPaymentTest extends BaseClass {
 			
 			}
 			
-			else if(URL.contains("https://testsite.apmex.com/opc/buy/revieworder")) {
+			else if (URL.contains("https://testsite.apmex.com/opc/buy/revieworder")) {
 				
 				 rvwpage.clickPaymentEditBtn();
 				 
 				 
 			}
 			
-			
-			
-			
-			paymentPg.clickpayPalOption();
+			paymentPg.clickBankWire();
 			
 			paymentPg.clickPaperCheck();
 			

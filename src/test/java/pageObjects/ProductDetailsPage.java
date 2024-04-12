@@ -15,7 +15,7 @@ public class ProductDetailsPage extends BasePage {
 	@FindBy (xpath="(//input[@name='qty'])")
 	WebElement prodQuantityBox;
 	
-	@FindBy(xpath="//button[@type='submit']")
+	@FindBy(xpath="//a[@class='cta add-to-cart-button-detail-view']")
 	WebElement addToCartButton;
 	
 	@FindBy (xpath="//a[normalize-space()='Add to Favorites']")
@@ -60,7 +60,7 @@ public class ProductDetailsPage extends BasePage {
 	public void enterProdQuantity() {
 		
 		
-		prodQuantityBox.sendKeys("2");
+		prodQuantityBox.sendKeys("3");
 	}
 	
 	public void clickAddToCartBtn(){

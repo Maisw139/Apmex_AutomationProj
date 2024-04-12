@@ -12,7 +12,7 @@ import utilities.DataProviders;
 public class TC_003_ValidInvalidLoginTest extends BaseClass {
 
 	@Test(dataProvider = "LoginData", dataProviderClass = DataProviders.class)
-	public void test_LoginDDT(String email, String pwd, String exp) {
+	public void test_ValidInvalidLogin(String email, String pwd, String exp) {
 		logger.info(" Starting TC_003_LoginDataDrivenTest ");
 
 		try {

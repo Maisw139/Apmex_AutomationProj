@@ -244,3 +244,37 @@
 12:28:34.032 [main] INFO  testCases.TC_010_PriceAlertTest - Providing valid password from config.properties file
 12:28:35.889 [main] INFO  testCases.TC_010_PriceAlertTest - clicked login button
 12:28:47.067 [main] INFO  testCases.TC_010_PriceAlertTest - Closing the application
+11:06:25.584 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+11:06:25.974 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+11:06:29.768 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+11:06:29.770 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+11:06:52.016 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+11:07:17.659 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+11:07:17.660 [main] WARN  testCases.TC_001_AccountRegistrationTest - customer registration is not successful
+11:07:17.660 [main] ERROR testCases.TC_001_AccountRegistrationTest - test failed..
+11:07:17.898 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:07:47.742 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+11:07:47.935 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+11:07:52.074 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+11:07:52.084 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+11:08:14.091 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+11:08:59.435 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+11:08:59.435 [main] WARN  testCases.TC_001_AccountRegistrationTest - customer registration is not successful
+11:08:59.436 [main] ERROR testCases.TC_001_AccountRegistrationTest - test failed..
+11:08:59.539 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:11:37.451 [main] INFO  testCases.TC_001_AccountRegistrationTest - Launching the application.
+11:11:37.711 [main] INFO  testCases.TC_001_AccountRegistrationTest - Starting TC_001_AccountRegistrationTest.
+11:11:41.557 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to fill out the registration form.
+11:11:41.580 [main] INFO  testCases.TC_001_AccountRegistrationTest - Providing customer details.
+11:12:04.791 [main] INFO  testCases.TC_001_AccountRegistrationTest - Clicked Create Account button to finish the registration.
+11:12:04.891 [main] INFO  testCases.TC_001_AccountRegistrationTest - verifying customer registration
+11:12:04.891 [main] INFO  testCases.TC_001_AccountRegistrationTest - test passed..
+11:12:04.896 [main] INFO  testCases.TC_001_AccountRegistrationTest - ********* finished TC_001_AccountRegistrationTest ******
+11:12:04.965 [main] INFO  testCases.TC_001_AccountRegistrationTest - Closing the application
+11:12:12.888 [main] INFO  testCases.TC_002_LoginTest - Launching the application.
+11:12:13.092 [main] INFO  testCases.TC_002_LoginTest - Starting TC_002_LoginTest
+11:12:14.792 [main] INFO  testCases.TC_002_LoginTest - Clicked Signin
+11:12:15.284 [main] INFO  testCases.TC_002_LoginTest - Providing valid email from config.properties file
+11:12:15.594 [main] INFO  testCases.TC_002_LoginTest - Providing valid password from config.properties file
+11:12:17.068 [main] INFO  testCases.TC_002_LoginTest - clicked login button
+11:12:21.378 [main] INFO  testCases.TC_002_LoginTest - Closing the application

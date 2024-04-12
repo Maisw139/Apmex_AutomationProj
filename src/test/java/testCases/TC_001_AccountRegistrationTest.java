@@ -16,6 +16,7 @@ public class TC_001_AccountRegistrationTest extends BaseClass {
 		logger.info("Starting TC_001_AccountRegistrationTest.");
 		try {
 		HomePage hp= new HomePage(driver);
+		hp.clickSignin();
 		hp.clickCreateAccount();
 		logger.info("Clicked Create Account button to fill out the registration form.");
 		

@@ -111,15 +111,15 @@ public class TC_006_CreditCardPaymentTest extends BaseClass {
 				
 			}
 			
-			
-				
+			Thread.sleep(5000);
 			
 			paymentPg.clickBankWire();
 			
+			Thread.sleep(5000);
+			
 			paymentPg.clickCreditCard();
 			
-			
-		
+			Thread.sleep(20000);
 			
 			paymentPg.ClickAddNewCreditCard();
 			

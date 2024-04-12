@@ -54,7 +54,7 @@ try {
 			boolean targetpage=macc.isMyAccountPageExists();
 			
 			Assert.assertEquals(targetpage, true);
-}
+
 			
 			/*String URL= driver.getCurrentUrl();
 			if (URL.contains("https://testsite.apmex.com/account/myaccount"))
@@ -67,13 +67,13 @@ try {
 			{
 
 				System.out.println("Test failed");
-}
+}*/
 			
 			macc.clickLogout();
 			
-}*/
+			logger.info("clicked logout button");
 			
-			
+}
 			
 			
 catch (Exception e) {

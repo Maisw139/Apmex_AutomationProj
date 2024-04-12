@@ -12,7 +12,7 @@
     <parameter name="browser" value="chrome"/>    <!-- passing browser parameter to BaseClass ->Setup() -->
     <classes>
    
-   	 <class name="testCases.TC_001_AccountRegistrationTest"/> 
+   	  <class name="testCases.TC_001_AccountRegistrationTest"/> 
    	  <class name="testCases.TC_002_LoginTest"/>   
       <class name="testCases.TC_003_ValidInvalidLoginTest"/> 
    	  <class name="testCases.TC_004_PaperCheckPaymentTest"/> 
@@ -22,6 +22,11 @@
    	  <class name="testCases.TC_008_ForgotPasswordTest"/>
    	  <class name="testCases.TC_009_AddToFavorites"/>
    	  <class name="testCases.TC_010_PriceAlertTest"/>
+   	  <class name="testCases.TC_011_NewCustomer_CCPaymentTest"/>
+   	  <class name="testCases.TC_012_NewCustomer_BankwirePaymentTest"/>
+   	  <class name="testCases.TC_013_NewCustomer_PaperCheckPaymentTest"/>
+   	  
+   	  
    	  
    	     
     </classes>

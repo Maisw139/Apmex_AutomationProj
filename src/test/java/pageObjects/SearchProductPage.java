@@ -23,13 +23,13 @@ public class SearchProductPage extends BasePage {
 	
 	public void enterSilverProduct()
 	{
-		searchBox.sendKeys("94632");	
+		searchBox.sendKeys("259012");	
 		
 	}
 	
 	public void enterPlatinumProduct()
 	{
-		searchBox.sendKeys("212157");	
+		searchBox.sendKeys("76687");	
 		
 	}
 	

@@ -14,13 +14,13 @@ public PaymentPage (WebDriver driver) {
 @FindBy(xpath=("//span[normalize-space()='PayPal']"))
 WebElement payPalOption;
 	
-@FindBy (xpath=("//header[contains(@class,'drawer-header')]//div/span[contains(text(),'Bank Wire')]"))
+@FindBy (xpath=("//span[contains(text(),'Bank Wire')]"))
 WebElement bankWireOption;
 
 @FindBy (xpath=("//header[contains(@class,'drawer-header')]//div/span[contains(text(),'Paper Check')]"))
 WebElement paperCheckOption;
 
-@FindBy (xpath=("//span[contains(text(),'Credit Card')]"))
+@FindBy (xpath=("//div[@class='span-7']"))         //(xpath=("//span[contains(text(),'Credit Card')]"))
 WebElement creditCardOption;
 
 @FindBy(xpath="//a[@onclick=\"OPCCheckout.selectShippingAddress('/OPCCheckout/SelectShippingAddress', '#form-opc-select-shipping');return false;\"]")
@@ -35,7 +35,7 @@ WebElement bankWireProceedToShipping;
 @FindBy (xpath="(//button[normalize-space()='Proceed to Shipping Method'])[1]")//(//a[@class='card-select-header-title'])[1]
 WebElement creditCardProceedToShipping;
 
-@FindBy (xpath="//div[@class='checkout']//p[1]")
+@FindBy (xpath="//div[@class='card-select-card new-address']//address")    //(xpath="//div[@class='checkout']//p[1]")
 WebElement addNewCreditCard;
 
 @FindBy (xpath="//input[@id='card-holder-name-1']")
